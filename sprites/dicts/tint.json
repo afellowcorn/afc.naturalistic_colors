@@ -1,0 +1,30 @@
+[
+	{
+		"mode": "append",
+		"text": {
+			"colour_groups": {
+				"AFC_SILVER_BLACK": "white",
+				"AFC_SILVER_BLUE": "white",
+				"AFC_SILVER_CHOC": "white",
+				"AFC_SILVER_LILAC": "white",
+				"AFC_SILVER_CINN": "white",
+				"AFC_SILVER_FAWN": "white",
+				"AFC_SILVER_RED": "white",
+				"AFC_SILVER_CREAM": "white",
+				"AFC_GOLDEN_BLACK": "golden",
+				"AFC_GOLDEN_BLUE": "golden",
+				"AFC_GOLDEN_CHOC": "golden",
+				"AFC_GOLDEN_LILAC": "cream",
+				"AFC_GOLDEN_CINN": "golden",
+				"AFC_GOLDEN_FAWN": "cream",
+				"AFC_GOLDEN_RED": "golden",
+				"AFC_GOLDEN_CREAM": "cream",
+				"AFC_MIDNIGHT_CHARCOAL": "black",
+				"AFC_TWILIGHT_CHARCOAL": "brown",
+				"AFC_SUMMER": "chinchilla",
+				"AFC_SMOKY_ROSE": "lilac",
+				"AFC_PLUM_GREY": "soot"
+			}
+		}
+	}
+]

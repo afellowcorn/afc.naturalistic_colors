@@ -1,0 +1,53 @@
+{
+    "mode": "append",
+    "text": {
+        "exceptions": [
+            {
+                "colors": [
+                    "AFC_SILVER_BLACK",
+                    "AFC_SILVER_BLUE",
+                    "AFC_SILVER_CHOC",
+                    "AFC_SILVER_LILAC",
+                    "AFC_SILVER_CINN",
+                    "AFC_SILVER_FAWN",
+                    "AFC_SILVER_RED",
+                    "AFC_SILVER_CREAM",
+                    "AFC_GOLDEN_BLACK",
+                    "AFC_GOLDEN_BLUE",
+                    "AFC_GOLDEN_CHOC",
+                    "AFC_GOLDEN_LILAC",
+                    "AFC_GOLDEN_CINN",
+                    "AFC_GOLDEN_FAWN",
+                    "AFC_GOLDEN_RED",
+                    "AFC_GOLDEN_CREAM"
+                ],
+                "poses": ["newborn0", "newborn1", "newborn2"],
+                "layers":
+                {
+                    "5": {
+                        "group_name": "SMOKEPATTERNGRAD",
+                        "color": "newborn_pattern_gradient_top"
+                    },
+                    "4": {
+                        "group_name": "SMOKEPATTERNDARK",
+                        "color": "newborn_pattern_gradient_top"
+                    },
+                    "3": {
+                        "group_name": "SMOKEPATTERNLIGHT",
+                        "color": "newborn_pattern"
+                    },
+                    "2": {
+                        "group_name": "SMOKETOPGRAD",
+                        "color": "newborn_pattern_gradient_top"
+                    },
+                    "1": {
+                        "group_name": "BASEMASK",
+                        "color": "newborn_pattern"
+                    }
+                }
+            }
+
+        ]
+    }
+}
+

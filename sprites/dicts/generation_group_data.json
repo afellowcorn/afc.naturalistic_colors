@@ -1,0 +1,32 @@
+[
+	{
+		"mode": "append",
+		"text": {
+			"pelts": {
+				"colors": {
+					"AFC_SILVER_BLACK": "black",
+					"AFC_SILVER_BLUE": "black",
+					"AFC_SILVER_CHOC": "brown",
+					"AFC_SILVER_LILAC": "brown",
+					"AFC_SILVER_CINN": "brown",
+					"AFC_SILVER_FAWN": "brown",
+					"AFC_SILVER_RED": "ginger",
+					"AFC_SILVER_CREAM": "ginger",
+					"AFC_GOLDEN_BLACK": "black",
+					"AFC_GOLDEN_BLUE": "black",
+					"AFC_GOLDEN_CHOC": "brown",
+					"AFC_GOLDEN_LILAC": "brown",
+					"AFC_GOLDEN_CINN": "brown",
+					"AFC_GOLDEN_FAWN": "brown",
+					"AFC_GOLDEN_RED": "ginger",
+					"AFC_GOLDEN_CREAM": "ginger",
+					"AFC_MIDNIGHT_CHARCOAL": "black",
+					"AFC_TWILIGHT_CHARCOAL": "brown",
+					"AFC_SUMMER": "white",
+					"AFC_SMOKY_ROSE": "ginger",
+					"AFC_PLUM_GREY": "black"
+				}
+			}
+		}
+	}
+]

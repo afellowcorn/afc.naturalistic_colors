@@ -1,0 +1,49 @@
+{
+    "name": "AFC_TwilightCharcoal_BasicRecipe",
+    "layer_order": [["1", "1b"], "2", "3", "4", "5", ["6", "6b"], "7", "8"],
+    "layers": {
+        "8": {
+            "group_name": "LEGPATTERNGRAD",
+            "color": "pattern",
+            "opacity": 60
+        },
+        "7": {
+            "group_name": "SMOKEPATTERNGRAD",
+            "color": "pattern_gradient_top",
+            "opacity": 55
+        },
+        "6b": {
+            "group_name": "SMOKEPATTERNGRAD",
+            "blend_mode": "mask"
+        },
+        "6": {
+            "pelt_name": "SingleColour",
+            "palette": "AFC_TWILIGHT_CHARCOAL"
+        },
+        "5": {
+            "group_name": "SINGLESTRIPEPATTERN",
+            "color": "pattern_gradient_top"
+        },
+        "4": {
+            "group_name": "EXOTICMUZZLE",
+            "color": "pattern"
+        },
+        "3": {
+            "group_name": "MASKEDCHIN",
+            "color": "exotic_light_pattern"
+        },
+        "2": {
+            "group_name": "EXOTICPATTERNLIGHT",
+            "color": "exotic_light_pattern"
+        },
+        "1b": {
+            "group_name": "SMOKEPATTERNDARK",
+            "blend_mode": "mask"
+        },
+        "1": {
+            "group_name": "BASICPATTERNGRAD",
+            "color": "pattern_gradient_top"
+        }
+    },
+    "exceptions": []
+}

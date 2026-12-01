@@ -1,0 +1,54 @@
+{
+    "mode": "append",
+    "text": {
+        "exceptions": [
+            {
+                "colors": [
+                    "AFC_SILVER_BLACK",
+                    "AFC_SILVER_BLUE",
+                    "AFC_SILVER_CHOC",
+                    "AFC_SILVER_LILAC",
+                    "AFC_SILVER_CINN",
+                    "AFC_SILVER_FAWN",
+                    "AFC_SILVER_RED",
+                    "AFC_SILVER_CREAM",
+                    "AFC_GOLDEN_BLACK",
+                    "AFC_GOLDEN_BLUE",
+                    "AFC_GOLDEN_CHOC",
+                    "AFC_GOLDEN_LILAC",
+                    "AFC_GOLDEN_CINN",
+                    "AFC_GOLDEN_FAWN",
+                    "AFC_GOLDEN_RED",
+                    "AFC_GOLDEN_CREAM"
+                ],
+                "layer_order": ["1", "2", "3", "3.5", "4", "5", ["6", ["7", "8", "+blend_mode:mask"]]],
+                "layers":
+                {
+                    "3.5": {
+                        "group_name": "TICKEDTOPGRAD",
+                        "color": "pattern"
+                    }
+                }
+            },
+            {
+                "colors": "AFC_MIDNIGHT_CHARCOAL",
+                "layers": {
+                    "3": {
+                        "pelt_name": "AFC_MidnightCharcoal_Basic",
+                        "palette": "AFC_MIDNIGHT_CHARCOAL"
+                    }
+                }
+            },
+            {
+                "colors": "AFC_TWILIGHT_CHARCOAL",
+                "layers": {
+                    "3": {
+                        "pelt_name": "AFC_TwilightCharcoal_Basic",
+                        "palette": "AFC_TWILIGHT_CHARCOAL"
+                    }
+                }
+            }
+
+        ]
+    }
+}

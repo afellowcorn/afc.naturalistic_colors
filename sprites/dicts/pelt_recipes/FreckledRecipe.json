@@ -1,0 +1,25 @@
+{
+    "mode": "append",
+    "text": {
+        "exceptions": [
+            {
+                "colors": "AFC_MIDNIGHT_CHARCOAL",
+                "layers": {
+                    "3": {
+                        "pelt_name": "AFC_MidnightCharcoal_Basic",
+                        "palette": "AFC_MIDNIGHT_CHARCOAL"
+                    }
+                }
+            },
+            {
+                "colors": "AFC_TWILIGHT_CHARCOAL",
+                "layers": {
+                    "3": {
+                        "pelt_name": "AFC_TwilightCharcoal_Basic",
+                        "palette": "AFC_TWILIGHT_CHARCOAL"
+                    }
+                }
+            }
+        ]
+    }
+}

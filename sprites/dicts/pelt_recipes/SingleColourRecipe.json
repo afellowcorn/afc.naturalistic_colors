@@ -1,0 +1,52 @@
+{
+    "mode": "append",
+    "text": {
+        "exceptions": [
+            {
+                "colors": [
+                    "AFC_SILVER_BLACK",
+                    "AFC_SILVER_BLUE",
+                    "AFC_SILVER_CHOC",
+                    "AFC_SILVER_LILAC",
+                    "AFC_SILVER_CINN",
+                    "AFC_SILVER_FAWN",
+                    "AFC_SILVER_RED",
+                    "AFC_SILVER_CREAM",
+                    "AFC_GOLDEN_BLACK",
+                    "AFC_GOLDEN_BLUE",
+                    "AFC_GOLDEN_CHOC",
+                    "AFC_GOLDEN_LILAC",
+                    "AFC_GOLDEN_CINN",
+                    "AFC_GOLDEN_FAWN",
+                    "AFC_GOLDEN_RED",
+                    "AFC_GOLDEN_CREAM"
+                ],
+                "layer_order": ["1", "2", "3", "4"],
+                "layers":
+                {
+                    "4": {
+                        "group_name": "TICKEDTOPGRAD",
+                        "color": "pattern"
+                    }
+                }
+            },
+            {
+                "colors": [
+                    "AFC_MIDNIGHT_CHARCOAL",
+                    "AFC_TWILIGHT_CHARCOAL",
+                    "AFC_SMOKY_ROSE"
+                ],
+                "layers": {
+                    "3": {
+                        "color": "pattern",
+                        "opacity": 85
+                    },
+                    "1": {
+                        "color": "base_gradient_top"
+                    }
+                }
+            }
+
+        ]
+    }
+}

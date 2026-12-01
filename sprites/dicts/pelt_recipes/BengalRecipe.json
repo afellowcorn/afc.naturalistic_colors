@@ -1,0 +1,40 @@
+{
+    "mode": "append",
+    "text": {
+        "exceptions": [
+            {
+                "colors": [
+                    "AFC_SILVER_BLACK",
+                    "AFC_SILVER_CINN"
+                ],
+                "layers": {
+                    "8": {
+                        "group_name": "FRECKLEDPATTERNGRAD",
+                        "color": "exotic_pattern"
+                    },
+                    "7": {
+                        "color": "exotic_pattern_gradient_top"
+                    }
+                }
+            },
+            {
+                "colors": "AFC_MIDNIGHT_CHARCOAL",
+                "layers": {
+                    "3": {
+                        "pelt_name": "AFC_MidnightCharcoal_Exotic",
+                        "palette": "AFC_MIDNIGHT_CHARCOAL"
+                    }
+                }
+            },
+            {
+                "colors": "AFC_TWILIGHT_CHARCOAL",
+                "layers": {
+                    "3": {
+                        "pelt_name": "AFC_TwilightCharcoal_Exotic",
+                        "palette": "AFC_TWILIGHT_CHARCOAL"
+                    }
+                }
+            }
+        ]
+    }
+}

@@ -1,0 +1,65 @@
+{
+    "mode": "append",
+    "text": {
+        "exceptions": [
+            {
+                "colors": "AFC_MIDNIGHT_CHARCOAL",
+                "layer_order": ["1", "2", "3", ["4.2", "4.2b"], "4.3", "4.4", "4", ["5", "6"], "7"],
+                "layers": {
+                    "4.4": {
+                        "group_name": "LEGPATTERNGRAD",
+                        "color": "exotic_pattern",
+                        "opacity": 35
+                    },
+                    "4.3": {
+                        "group_name": "SMOKEPATTERNGRAD",
+                        "color": "exotic_pattern_gradient_top",
+                        "opacity": 75
+                    },
+                    "4.2b": {
+                        "group_name": "SMOKEPATTERNGRAD",
+                        "blend_mode": "mask"
+                    },
+                    "4.2": {
+                        "pelt_name": "SingleColour",
+                        "palette": "AFC_MIDNIGHT_CHARCOAL"
+                    },
+                    "3": {
+                        "group_name": "BASICPATTERNGRAD",
+                        "color": "exotic_pattern_gradient_top",
+                        "opacity": 85
+                    }
+                }
+            },
+            {
+                "colors": "AFC_TWILIGHT_CHARCOAL",
+                "layer_order": ["1", "2", "3", ["4.2", "4.2b"], "4.3", "4.4", "4", ["5", "6"], "7"],
+                "layers": {
+                    "4.4": {
+                        "group_name": "LEGPATTERNGRAD",
+                        "color": "exotic_pattern",
+                        "opacity": 35
+                    },
+                    "4.3": {
+                        "group_name": "SMOKEPATTERNGRAD",
+                        "color": "exotic_pattern_gradient_top",
+                        "opacity": 55
+                    },
+                    "4.2b": {
+                        "group_name": "SMOKEPATTERNGRAD",
+                        "blend_mode": "mask"
+                    },
+                    "4.2": {
+                        "pelt_name": "SingleColour",
+                        "palette": "AFC_MIDNIGHT_CHARCOAL"
+                    },
+                    "3": {
+                        "group_name": "BASICPATTERNGRAD",
+                        "color": "exotic_pattern_gradient_top",
+                        "opacity": 75
+                    }
+                }
+            }
+        ]
+    }
+}

@@ -1,0 +1,11 @@
+[
+	{
+		"mode": "append",
+		"text": {
+		    "AFC_MidnightCharcoal_Basic": "AFC_MidnightCharcoal_BasicRecipe",
+		    "AFC_MidnightCharcoal_Exotic": "AFC_MidnightCharcoal_ExoticRecipe",
+		    "AFC_TwilightCharcoal_Basic": "AFC_TwilightCharcoal_BasicRecipe",
+		    "AFC_TwilightCharcoal_Exotic": "AFC_TwilightCharcoal_ExoticRecipe"
+		}
+	}	
+]
